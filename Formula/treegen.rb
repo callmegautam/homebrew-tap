@@ -1,7 +1,6 @@
 class Treegen < Formula
   desc "Print a clean folder tree, or turn one back into files"
   homepage "https://github.com/callmegautam/treegen"
-  version "0.2.0"
   license "MIT"
 
   on_macos do
