@@ -5,23 +5,23 @@ class Treegen < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/callmegautam/treegen/releases/download/v0.2.0/treegen_darwin_arm64.tar.gz"
-      sha256 "b8785fcfb1f083b32d01d98e5d9c46351897b445c1a103c7bc513f426e7c30c8"
+      url "https://github.com/callmegautam/treegen/releases/download/v0.2.1/treegen_darwin_arm64.tar.gz"
+      sha256 "9bb42286adcc4d3ff6c9b72b48c0f0c61b6a28e50317826834d04d0f6d84cea9"
     end
     on_intel do
-      url "https://github.com/callmegautam/treegen/releases/download/v0.2.0/treegen_darwin_amd64.tar.gz"
-      sha256 "bf9b92d93424bf9c7cd1014b5fc4ec70df2136252943d26aa3f09946a1925608"
+      url "https://github.com/callmegautam/treegen/releases/download/v0.2.1/treegen_darwin_amd64.tar.gz"
+      sha256 "5d80c4488d60c9c5ae9e422c71c6a101490515fbf06c72f4a0d4cda55ee28ade"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/callmegautam/treegen/releases/download/v0.2.0/treegen_linux_arm64.tar.gz"
-      sha256 "99d73ac0242c202add14653f39d015596e6b5be31552eb43d5f5f0165eb07522"
+      url "https://github.com/callmegautam/treegen/releases/download/v0.2.1/treegen_linux_arm64.tar.gz"
+      sha256 "455f3197f0be2dbd68478c9e945b2c33c7079e3d08d6412cbf7fa1e7cf2d87a2"
     end
     on_intel do
-      url "https://github.com/callmegautam/treegen/releases/download/v0.2.0/treegen_linux_amd64.tar.gz"
-      sha256 "f1a17a74e581d7e413b9e4c42952597e6bdf8dbd56f30f840d4518a9089d2efe"
+      url "https://github.com/callmegautam/treegen/releases/download/v0.2.1/treegen_linux_amd64.tar.gz"
+      sha256 "23da5945885ee4ea3505a6abb4e79830c35d2ac54e379d01b33ef58ab15b39f1"
     end
   end
 
